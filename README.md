@@ -3,12 +3,11 @@
 # ⚡ PRISM FILES v1.0 ⚡
 ### *Next-Generation Offline Cyber-Prism File Manager, Security Scanner & Mobile IDE*
 
-![Platform](https://shields.io)
-![Kotlin](https://shields.io)
-![Jetpack Compose](https://shields.io)
-![Offline](https://shields.io)
+`Android 8.0+` • `100% Kotlin` • `Jetpack Compose (Material 3)` • `100% Offline & Zero-Telemetry`
 
 **⚡ Powered by Prism Crew ⚡**
+
+[📥 Son Sürümü İndir (APK)](https://github.com)
 
 </div>
 
@@ -23,7 +22,7 @@
 ## ✨ Öne Çıkan Özellikler
 
 * 🛡️ **PrismShield (5 Katmanlı Güvenlik Motoru):**
-  * `.apk` dosyaları kurulmadan önce otomatik olarak derin analizden geçirilir.
+  * `.apk` dosyaları kurulmadan önce otomatik olarak derin statik analizden geçirilir.
   * **Tehlikeli İzin & Trojan Analizi:** SMS okuma, Erişilebilirlik (Accessibility) servisi ele geçirme ve sahte ekran (Overlay) izinlerini yakalar.
   * **Bytecode & Gizli Yük Taraması:** `classes.dex` içinde `DexClassLoader`, `Runtime.exec`, `SmsManager` çağrılarını ve `assets/` içine gizlenmiş ikincil `.dex`/`.so`/`.apk` dosyalarını tespit eder.
   * **Magic Bytes & Çift Uzantı Koruması:** `.pdf.apk` veya Unicode RTL hileleriyle gizlenmiş çalıştırılabilir dosyaları engeller.
@@ -45,11 +44,10 @@
   * **ZIP Arşiv Yöneticisi:** Arşiv içeriğini çıkarmadan görüntüleme, tek tıkla çıkarma (Extract) ve klasör/dosya sıkıştırma.
   * **Medya Suite:** Yerleşik Video oynatıcı, Müzik çalar ve Zoom destekli Fotoğraf görüntüleyici.
 
-* ⚡ **Gelişmiş Dosya Yönetimi:**
+* ⚡ **Gelişmiş Dosya Yönetimi & Crash Koruması:**
   * Basılı tutarak **Çoklu Seçim (Multi-Select)** ve toplu silme.
-  * **Liste** ve **2 Sütunlu Izgara (Grid)** görünümü geçişi.
-  * Ada, boyuta ve tarihe göre akıllı sıralama ve tüm telefonda global dosya arama.
-  * Açıp kapatılabilen önbellekli görsel önizleme (`ThumbnailLoader`) motoru.
+  * **Liste** ve **2 Sütunlu Izgara (Grid)** görünümü geçişi, akıllı sıralama ve global arama.
+  * Beklenmedik hataları yakalayıp loglayan özel **Prism Crash Screen**.
 
 ---
 
@@ -58,7 +56,7 @@
 ```text
 com.prismfiles.app
 ├── backend/        # Dosya işlemleri, ZIP, Shizuku/Root, Thumbnail ve PrismShield motorları
-├── core/           # Uygulama ekran akışı ve navigasyon yönetimi (AppNavigator)
+├── core/           # Uygulama ekran akışı, navigasyon (AppNavigator) ve CrashHandler
 ├── states/         # Ekran durumları ve sıralama modelleri
 └── ui/             # Jetpack Compose arayüz ekranları, özel tema (PrismTheme) ve bileşenler
     └── toasts/     # Modüler onay ve bildirim pencereleri
@@ -68,12 +66,10 @@ com.prismfiles.app
 
 ## 🛠️ Kaynak Koddan Derleme (Build)
 
-Projeyi yerel ortamınızda derlemek için:
-
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com
-   cd PrismFiles
+   git clone https://github.com/aliberkkoc3-hash/Prism-Files.git
+   cd Prism-Files
    ```
 2. Android SDK yolunuzu `local.properties` dosyasında tanımlayın:
    ```properties
@@ -88,6 +84,6 @@ Projeyi yerel ortamınızda derlemek için:
 
 ## 👥 Geliştirici Ekibi
 
-* **Prism Crew** — *Architecture, UI/UX Design, Security & DevTools*
+* **Prism Crew (BFAli)** — *Architecture, UI/UX Design, Security & DevTools*
 
 > *Not: Prism Files tamamen yerel çalışır; hiçbir kullanıcı verisi toplanmaz veya harici sunuculara gönderilmez.*
