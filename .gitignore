@@ -1,0 +1,43 @@
+# Derleme ve Gradle Çıktıları
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# İmza Sertifikaları & Hassas Anahtarlar (ÇOK ÖNEMLİ)
+*.jks
+*.keystore
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Yerel Sistem ve SDK Yolları
+local.properties
+
+# IDE & Editör Dosyaları (VS Code / Android Studio / IntelliJ)
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# İşletim Sistemi Kalıntıları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log ve Geçici Dosyalar
+*.log
+hs_err_pid*
+replay_pid*
