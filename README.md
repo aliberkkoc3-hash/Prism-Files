@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ PRISM FILES v1.0 ⚡
-### *Next-Generation Offline Cyber-Prism File Manager, Security Scanner & Mobile IDE*
+### *Next-Generation Offline Prism File Manager, Security Scanner & Mobile IDE*
 
 `Android 8.0+` • `100% Kotlin` • `Jetpack Compose (Material 3)` • `100% Offline & Zero-Telemetry`
 
