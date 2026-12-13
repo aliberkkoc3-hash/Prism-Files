@@ -7,7 +7,7 @@
 
 **⚡ Powered by Prism Crew ⚡**
 
-[📥 Son Sürümü İndir (APK)](https://github.com)
+**[📥 Son Sürümü İndir (APK)](https://github.com/aliberkkoc3-hash/Prism-Files/releases/tag/1.0)**
 
 </div>
 
